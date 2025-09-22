@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Cyberpunk Calculator</title>
+    <meta name="description" content="A dystopian cyberpunk calculator with neon accents and animated circuitry." />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Share+Tech+Mono&display=swap" rel="stylesheet" />
+
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <div class="background" aria-hidden="true">
+      <div class="circuit-layer"></div>
+      <div class="grid-layer"></div>
+      <div class="scanlines"></div>
+    </div>
+
+    <main class="wrapper">
+      <section class="calculator" role="application" aria-label="Cyberpunk calculator">
+        <header class="branding">
+          <h1 class="brand-title" aria-hidden="true">CYBER/CALC</h1>
+        </header>
+
+        <div class="display" aria-live="polite" aria-atomic="true">
+          <div id="history" class="history" aria-hidden="true"></div>
+          <div id="display" class="current" role="status">0</div>
+        </div>
+
+        <div class="keys" role="group" aria-label="Calculator keypad">
+          <button class="key key-func" data-action="clear" aria-label="All Clear">AC</button>
+          <button class="key key-func" data-action="delete" aria-label="Delete">DEL</button>
+          <button class="key key-func" data-action="percent" aria-label="Percent">%</button>
+          <button class="key key-op" data-action="operator" data-operator="/" aria-label="Divide">÷</button>
+
+          <button class="key" data-value="7">7</button>
+          <button class="key" data-value="8">8</button>
+          <button class="key" data-value="9">9</button>
+          <button class="key key-op" data-action="operator" data-operator="*" aria-label="Multiply">×</button>
+
+          <button class="key" data-value="4">4</button>
+          <button class="key" data-value="5">5</button>
+          <button class="key" data-value="6">6</button>
+          <button class="key key-op" data-action="operator" data-operator="-" aria-label="Subtract">−</button>
+
+          <button class="key" data-value="1">1</button>
+          <button class="key" data-value="2">2</button>
+          <button class="key" data-value="3">3</button>
+          <button class="key key-op" data-action="operator" data-operator="+" aria-label="Add">+</button>
+
+          <button class="key key-func" data-action="sign" aria-label="Toggle sign">±</button>
+          <button class="key" data-value="0">0</button>
+          <button class="key" data-value=".">.</button>
+          <button class="key key-eq" data-action="equals" aria-label="Equals">=</button>
+        </div>
+
+        <footer class="legend" aria-hidden="true">
+          <p>ENTER = =,  ESC = AC,  ⌫ = DEL</p>
+        </footer>
+      </section>
+    </main>
+
+    <script src="./script.js"></script>
+  </body>
+  </html>
+
+
